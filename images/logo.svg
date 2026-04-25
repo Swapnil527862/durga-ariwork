@@ -1,0 +1,14 @@
+<svg width="220" height="220" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="220" height="220" rx="38" fill="#FFF4F9"/>
+  <circle cx="110" cy="77" r="43" fill="#FFFFFF" stroke="#D94F93" stroke-width="4"/>
+  <path d="M88 77C96 65 103 62 110 62C117 62 124 65 132 77" stroke="#C7A45A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M89 82C99 95 103 96 110 96C117 96 121 95 131 82" stroke="#D94F93" stroke-width="4" stroke-linecap="round"/>
+  <path d="M110 52V104" stroke="#D94F93" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="110" cy="109" r="4" fill="#C7A45A"/>
+  <text x="110" y="152" text-anchor="middle" fill="#312535" font-family="Poppins, Arial, sans-serif" font-size="19" font-weight="700">
+    Durga Aari Work
+  </text>
+  <text x="110" y="173" text-anchor="middle" fill="#7B6A7F" font-family="Poppins, Arial, sans-serif" font-size="10" font-weight="500" letter-spacing="0.8">
+    DESIGNER BOUTIQUE
+  </text>
+</svg>

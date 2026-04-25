@@ -1,0 +1,23 @@
+{
+  "name": "durga-ariwork",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "start": "npx http-server -p 8080 -o",
+    "build": "mkdir -p dist && cp index.html dist/ && cp style.css dist/ && cp script.js dist/ && cp -r images dist/",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Swapnil527862/durga-ariwork.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Swapnil527862/durga-ariwork/issues"
+  },
+  "homepage": "https://github.com/Swapnil527862/durga-ariwork#readme"
+}
